@@ -191,12 +191,18 @@ export default function Home() {
       <footer className="border-t border-border">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-4 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <Logo className="h-8 w-auto" />
-          <nav aria-label="Pie de página" className="flex gap-2">
+          <nav aria-label="Pie de página" className="flex flex-wrap gap-2">
             <Link href="/login" className="inline-flex min-h-11 items-center px-2 transition-colors hover:text-foreground">
               Ingresar
             </Link>
             <Link href="/registro" className="inline-flex min-h-11 items-center px-2 transition-colors hover:text-foreground">
               Crear cuenta
+            </Link>
+            <Link href="/terminos" className="inline-flex min-h-11 items-center px-2 transition-colors hover:text-foreground">
+              Términos
+            </Link>
+            <Link href="/politica-datos" className="inline-flex min-h-11 items-center px-2 transition-colors hover:text-foreground">
+              Política de datos
             </Link>
           </nav>
           <span>© {new Date().getFullYear()} COGIT</span>
