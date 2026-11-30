@@ -203,7 +203,7 @@ export default function RegistroPage() {
                 />
               </div>
 
-              <div className="flex items-center space-x-2">
+              <div className="flex items-start space-x-2">
                 <Checkbox
                   id="terminos"
                   checked={formData.aceptarTerminos}
@@ -212,11 +212,15 @@ export default function RegistroPage() {
                 />
                 <label
                   htmlFor="terminos"
-                  className="text-sm leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
+                  className="text-sm leading-snug peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
                 >
                   Acepto los{" "}
                   <Link href="/terminos" target="_blank" rel="noopener" className="text-purple-400 hover:text-purple-300">
                     términos y condiciones
+                  </Link>{" "}
+                  y autorizo el tratamiento de mis datos según la{" "}
+                  <Link href="/politica-datos" target="_blank" rel="noopener" className="text-purple-400 hover:text-purple-300">
+                    Política de datos
                   </Link>
                 </label>
               </div>
