@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
+import Link from "next/link"
 import { useRouter } from "next/navigation"
 import NavBar from "@/components/nav-bar"
 import { Switch } from "@/components/ui/switch"
@@ -112,6 +113,15 @@ export default function PerfilPage() {
             )}
 
             <CambiarPassword />
+
+            <nav aria-label="Documentos legales" className="flex flex-wrap gap-x-6 text-sm">
+              <Link href="/terminos" className="inline-flex min-h-11 items-center text-purple-400 hover:text-purple-300">
+                Términos y condiciones
+              </Link>
+              <Link href="/politica-datos" className="inline-flex min-h-11 items-center text-purple-400 hover:text-purple-300">
+                Política de datos
+              </Link>
+            </nav>
 
             <Button variant="outline" className="min-h-11" onClick={cerrarSesion}>
               Cerrar sesión
